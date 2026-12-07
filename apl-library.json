@@ -1,0 +1,20 @@
+{
+  "name": "discord_py_self",
+  "package": "discord.py-self",
+  "version": "1.0.0",
+  "title": "مكتبة discord_py_self — مكتبة discord للغة APL للغة APL",
+  "description": "مكتبة discord للغة APL. كلمات عربية للغة APL تلف حزمة discord.",
+  "entry": "discord_py_self_funcs.py",
+  "license": "PSF-2.0",
+  "python": ">=3.9",
+  "requires": [
+    "discord.py-self"
+  ],
+  "libraries": [],
+  "keywords": [
+    "apl",
+    "arabic",
+    "discord_py_self"
+  ],
+  "homepage": "https://github.com/AmmarBasha2011/apl-discord_py_self"
+}
